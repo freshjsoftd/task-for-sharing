@@ -36,7 +36,7 @@ console.log(data);
  */
 
 // Class Person task
-/* 
+
 class Person{
   constructor(name){
     this.name = name
@@ -45,7 +45,7 @@ class Person{
 
 const user = new Person('Bob');
 console.log(typeof user)
- */
+
 // checkAge task
 /* 
 function checkAge(age){
